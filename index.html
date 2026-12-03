@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>造梦佰乐｜AI 视觉创意与影像制作</title>
+  <meta name="description" content="造梦佰乐是一支融合创意导演、影像制作与 AI 技术的视觉团队，为品牌、艺人与内容创作者打造从概念到成片的视觉作品。">
+  <meta name="theme-color" content="#1f4bff">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="assets/site.css">
+</head>
+<body>
+  <a class="skip-link" href="#works">跳到作品</a>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="./" aria-label="造梦佰乐首页"><img class="brand-logo" src="assets/brand/logo.svg" alt="造梦佰乐" width="661" height="246"></a>
+    <nav class="nav" id="site-nav" aria-label="主导航">
+      <a href="#works">作品</a>
+      <a href="#about">关于我们</a>
+      <a href="#capabilities">核心能力</a>
+      <a href="#industries">服务行业</a>
+      <a href="#contact">联系合作</a>
+    </nav>
+    <div class="header-actions">
+      <a class="app-entry" href="#" data-application-link aria-disabled="true">AI 画布</a>
+      <div class="lang-switch" role="group" aria-label="Language / 语言" data-no-i18n>
+        <a href="?lang=zh" data-language="zh" lang="zh-CN" aria-label="中文" aria-current="true">中</a>
+        <a href="?lang=en" data-language="en" lang="en" aria-label="English" aria-current="false">EN</a>
+      </div>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="site-nav"><span class="sr-only">菜单</span><i></i><i></i></button>
+    </div>
+  </header>
+
+  <main>
+    <!-- 首屏 -->
+    <section class="hero" id="home" aria-labelledby="hero-title">
+      <div class="hero-sky" aria-hidden="true"><span class="cloud c1"></span><span class="cloud c2"></span><span class="cloud c3"></span><span class="grid-lines"></span></div>
+      <div class="container hero-inner">
+        <div class="hero-copy">
+          <span class="pill"><i class="dot"></i>造梦佰乐 · DREAM STUDIO</span>
+          <h1 id="hero-title"><span>把想象，</span><span class="hero-accent">造成梦。</span></h1>
+          <p class="hero-sub">AI 视觉创意与影像制作</p>
+          <p class="hero-lead">造梦佰乐是一支融合创意导演、影像制作与 AI 技术的视觉团队，为品牌、艺人与内容创作者打造从概念到成片的视觉作品。</p>
+          <div class="hero-actions">
+            <a class="btn btn-white" href="#works">查看作品 <span aria-hidden="true">→</span></a>
+            <a class="btn btn-ghost" href="#contact">联系合作</a>
+          </div>
+        </div>
+        <div class="hero-visual">
+          <figure class="reel-card">
+            <div class="reel-frame"><img src="assets/placeholders/media.svg" alt="造梦佰乐作品画面" width="1600" height="900"><span class="reel-play" aria-hidden="true"></span></div>
+            <figcaption><strong>SHOWREEL</strong><span>精选作品合集</span></figcaption>
+          </figure>
+          <div class="float-chip chip-a"><b>01</b>创意策划</div>
+          <div class="float-chip chip-b"><b>02</b>AI 视觉</div>
+          <div class="float-chip chip-c"><b>03</b>影像制作</div>
+        </div>
+      </div>
+      <div class="hero-word" aria-hidden="true" data-hero-word>DREAM</div>
+    </section>
+
+    <!-- 滚动带 -->
+    <section class="marquee" aria-label="服务范围">
+      <div class="marquee-track" data-marquee>
+        <span>创意策划</span><i>✦</i><span>商业广告</span><i>✦</i><span>品牌宣传片</span><i>✦</i><span>产品视频</span><i>✦</i><span>演唱会视觉</span><i>✦</i><span>MV</span><i>✦</i><span>AI 视觉</span><i>✦</i><span>创意影片</span><i>✦</i>
+      </div>
+    </section>
+
+    <!-- 作品 -->
+    <section class="section" id="works" aria-labelledby="works-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div><span class="kicker">SELECTED WORK</span><h2 id="works-title">作品集</h2></div>
+          <p>精选近期的商业广告、品牌影片、MV 与演唱会视觉项目。</p>
+        </div>
+        <div class="works-tools" data-reveal>
+          <label class="search-field">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"></circle><path d="m15.5 15.5 4.5 4.5"></path></svg>
+            <input type="search" data-work-search placeholder="搜索作品、艺人或关键词" aria-label="搜索作品、艺人或关键词">
+          </label>
+          <div class="filters" role="group" aria-label="作品分类">
+            <button type="button" class="filter is-active" data-category-filter="all" aria-pressed="true">全部</button>
+            <button type="button" class="filter" data-category-filter="commercial" aria-pressed="false">商业广告</button>
+            <button type="button" class="filter" data-category-filter="brand" aria-pressed="false">品牌宣传片</button>
+            <button type="button" class="filter" data-category-filter="product" aria-pressed="false">产品视频</button>
+            <button type="button" class="filter" data-category-filter="concert" aria-pressed="false">演唱会视觉</button>
+            <button type="button" class="filter" data-category-filter="mv" aria-pressed="false">MV</button>
+            <button type="button" class="filter" data-category-filter="creative" aria-pressed="false">创意影片</button>
+            <button type="button" class="filter" data-category-filter="creator" aria-pressed="false">自媒体</button>
+          </div>
+        </div>
+        <div class="works-grid" data-work-grid aria-label="作品列表"></div>
+        <p class="works-empty" data-search-empty hidden>暂时没有找到相关作品。</p>
+      </div>
+    </section>
+
+    <dialog class="film-dialog" data-film-dialog aria-labelledby="film-title">
+      <div class="film-panel">
+        <div class="film-top"><div><span class="kicker" data-film-category></span><h2 id="film-title" data-film-title>作品成片</h2></div><button type="button" class="film-close" data-film-close aria-label="关闭成片播放器">×</button></div>
+        <div class="film-frame"><video data-film-player controls playsinline preload="none" aria-label="完整作品视频"></video><p class="film-note" data-film-note hidden>此处为视频占位，请在配置文件中添加视频地址。</p></div>
+        <p class="film-desc" data-film-desc></p>
+      </div>
+    </dialog>
+
+    <!-- 关于 -->
+    <section class="section about" id="about" aria-labelledby="about-title">
+      <div class="container about-grid">
+        <div class="about-mark" data-reveal>
+          <span class="kicker">ABOUT US</span>
+          <h2 id="about-title">造梦佰乐</h2>
+          <span class="about-en">DREAM STUDIO</span>
+        </div>
+        <div class="about-copy" data-reveal>
+          <p class="about-lead">以创意造梦，<em>以技术成片。</em></p>
+          <p>每个品牌都有值得被看见的故事。造梦佰乐把导演思维、美术设计和 AI 生成技术放进同一条工作流，让好创意更快落地，让画面拥有更大的想象空间。</p>
+          <ul class="service-list" aria-label="服务内容">
+            <li><b>01</b>创意策划</li><li><b>02</b>影像制作</li><li><b>03</b>AI 视觉</li><li><b>04</b>后期包装</li>
+          </ul>
+          <a class="text-link" href="#capabilities">了解我们的能力 <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 前后对比 -->
+    <section class="section tint" id="compare" aria-labelledby="compare-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div><span class="kicker">BEFORE / AFTER</span><h2 id="compare-title">案例对比，<em>效果展示。</em></h2></div>
+          <p>同一段素材，经过 AI 增强、调色与视觉重构前后的效果对比。</p>
+        </div>
+        <div class="compare" data-compare style="--pos:50%" data-reveal>
+          <div class="compare-layer before"><video muted loop playsinline preload="none" aria-hidden="true" poster="assets/placeholders/before.svg" data-media-slot="media-01"></video><span class="compare-label">处理前 / 原始素材</span></div>
+          <div class="compare-layer after"><video muted loop playsinline preload="none" aria-hidden="true" poster="assets/placeholders/after.svg" data-media-slot="media-02"></video><span class="compare-label">处理后 / 最终效果</span></div>
+          <div class="compare-handle" aria-hidden="true"><span>⇆</span></div>
+          <input class="compare-range" type="range" min="0" max="100" value="50" aria-label="拖动分隔线，对照原始素材与最终效果">
+        </div>
+        <div class="compare-caption" data-reveal><span class="kicker">CASE 01</span><strong>从实拍素材到最终成片</strong></div>
+      </div>
+    </section>
+
+    <!-- 核心能力 -->
+    <section class="section" id="capabilities" aria-labelledby="cap-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div><span class="kicker">CAPABILITIES</span><h2 id="cap-title">从一个想法，<em>到一支成片。</em></h2></div>
+        </div>
+        <div class="cap-grid">
+          <article class="cap-card" data-reveal>
+            <div class="cap-media compare compare-mini" data-compare style="--pos:50%">
+              <div class="compare-layer before"><video muted loop playsinline preload="none" aria-hidden="true" poster="assets/placeholders/before.svg" data-media-slot="media-03"></video></div>
+              <div class="compare-layer after"><video muted loop playsinline preload="none" aria-hidden="true" poster="assets/placeholders/after.svg" data-media-slot="media-04"></video></div>
+              <div class="compare-handle" aria-hidden="true"><span>⇆</span></div>
+              <input class="compare-range" type="range" min="0" max="100" value="50" aria-label="拖动对比分隔线">
+            </div>
+            <div class="cap-body"><span class="cap-num">01</span><span class="kicker">LIVE × AI</span><h3>实拍与 AI 融合</h3><p>保留真实拍摄的质感，再用 AI 扩展场景、替换环境、增强细节，让预算花在最有价值的镜头上。</p></div>
+          </article>
+          <article class="cap-card" data-reveal>
+            <div class="cap-media"><video muted loop playsinline preload="none" aria-hidden="true" poster="assets/placeholders/media.svg" data-media-slot="media-05"></video></div>
+            <div class="cap-body"><span class="cap-num">02</span><span class="kicker">GENERATE</span><h3>AI 视觉生成</h3><p>基于品牌调性快速生成概念图、角色与场景，提案阶段就能看到接近成片的视觉效果。</p></div>
+          </article>
+          <article class="cap-card" data-reveal>
+            <div class="cap-media"><video muted loop playsinline preload="none" aria-hidden="true" poster="assets/placeholders/media.svg" data-media-slot="media-06"></video></div>
+            <div class="cap-body"><span class="cap-num">03</span><span class="kicker">POST</span><h3>后期包装与特效</h3><p>剪辑、调色、特效与动态包装一站完成，确保每一支作品在不同平台都有一致的品牌表现。</p></div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 工作流 -->
+    <section class="section navy" id="workflow" aria-labelledby="flow-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div><span class="kicker">WORKFLOW</span><h2 id="flow-title">自研工作流，<em>让创意更快落地。</em></h2></div>
+          <p>从分镜到提案，每一步都有专门的 AI 工具支撑。</p>
+        </div>
+        <div class="flow" data-flow data-reveal>
+          <div class="flow-tabs" role="tablist" aria-label="选择 AI 视觉工作流">
+            <button type="button" role="tab" class="flow-tab is-active" aria-selected="true" data-flow-tab="0"><span>01</span><strong>分镜生成</strong><small>STORYBOARD</small></button>
+            <button type="button" role="tab" class="flow-tab" aria-selected="false" tabindex="-1" data-flow-tab="1"><span>02</span><strong>造型设计</strong><small>STYLING</small></button>
+            <button type="button" role="tab" class="flow-tab" aria-selected="false" tabindex="-1" data-flow-tab="2"><span>03</span><strong>AI 画布</strong><small>CANVAS</small></button>
+            <button type="button" role="tab" class="flow-tab" aria-selected="false" tabindex="-1" data-flow-tab="3"><span>04</span><strong>创意提案</strong><small>PROPOSAL</small></button>
+            <button type="button" role="tab" class="flow-tab" aria-selected="false" tabindex="-1" data-flow-tab="4"><span>05</span><strong>提示词库</strong><small>PROMPTS</small></button>
+          </div>
+          <div class="flow-stage" role="tabpanel" aria-label="工作流演示">
+            <video class="is-active" muted loop playsinline preload="none" aria-hidden="true" poster="assets/placeholders/media.svg" data-media-slot="media-07"></video>
+            <video muted loop playsinline preload="none" aria-hidden="true" poster="assets/placeholders/media.svg" data-media-slot="media-08"></video>
+            <video muted loop playsinline preload="none" aria-hidden="true" poster="assets/placeholders/media.svg" data-media-slot="media-09"></video>
+            <video muted loop playsinline preload="none" aria-hidden="true" poster="assets/placeholders/media.svg" data-media-slot="media-10"></video>
+            <video muted loop playsinline preload="none" aria-hidden="true" poster="assets/placeholders/media.svg" data-media-slot="media-11"></video>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 行业 -->
+    <section class="section" id="industries" aria-labelledby="ind-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div><span class="kicker">INDUSTRIES</span><h2 id="ind-title">服务行业，<em>一套方法，多种场景。</em></h2></div>
+          <p>无论是新品上市、品牌焕新还是演出活动，我们都能给出匹配行业语境的视觉方案。</p>
+        </div>
+        <div class="ind-grid">
+          <article class="ind-card" data-reveal><img src="assets/placeholders/media.svg" alt="快消与零售" loading="lazy" width="1600" height="900"><div><span class="kicker">CONSUMER</span><h3>快消与零售</h3><p>新品发布、电商主图与短视频广告，高频产出也能保持统一质感。</p></div></article>
+          <article class="ind-card" data-reveal><img src="assets/placeholders/media.svg" alt="美妆与时尚" loading="lazy" width="1600" height="900"><div><span class="kicker">BEAUTY &amp; FASHION</span><h3>美妆与时尚</h3><p>大片级的光影与造型，配合 AI 场景延展，适配多平台投放。</p></div></article>
+          <article class="ind-card" data-reveal><img src="assets/placeholders/media.svg" alt="文旅与城市" loading="lazy" width="1600" height="900"><div><span class="kicker">TRAVEL</span><h3>文旅与城市</h3><p>把城市与目的地的气质拍出来，再用视觉创意讲出新故事。</p></div></article>
+          <article class="ind-card" data-reveal><img src="assets/placeholders/media.svg" alt="音乐与娱乐" loading="lazy" width="1600" height="900"><div><span class="kicker">MUSIC</span><h3>音乐与娱乐</h3><p>MV、演唱会舞台视觉与艺人内容，兼顾艺术表达和现场冲击力。</p></div></article>
+          <article class="ind-card" data-reveal><img src="assets/placeholders/media.svg" alt="科技与汽车" loading="lazy" width="1600" height="900"><div><span class="kicker">TECH</span><h3>科技与汽车</h3><p>把复杂的产品卖点转化为直观、有记忆点的画面。</p></div></article>
+          <article class="ind-card" data-reveal><img src="assets/placeholders/media.svg" alt="内容创作者" loading="lazy" width="1600" height="900"><div><span class="kicker">CREATORS</span><h3>内容创作者</h3><p>为自媒体与达人提供高效率、高完成度的视频内容支持。</p></div></article>
+        </div>
+        <p class="ind-foot" data-reveal>没有看到你的行业？<a href="#contact">欢迎直接联系我们聊聊。</a></p>
+      </div>
+    </section>
+
+    <!-- 数字到实体 -->
+    <section class="section tint" id="products" aria-labelledby="prod-title">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div><span class="kicker">DIGITAL TO PHYSICAL</span><h2 id="prod-title">一张画面，<em>延展成一整套周边。</em></h2></div>
+          <p>从视觉主画面出发，延展到服饰、配件与出行用品，让品牌形象走进日常生活。</p>
+        </div>
+        <div class="prod" data-prod style="--progress:0" data-reveal>
+          <div class="prod-stage">
+            <figure class="prod-item p1"><img src="assets/placeholders/product.svg" alt="T 恤" loading="lazy"><figcaption>T 恤</figcaption></figure>
+            <figure class="prod-item p2"><img src="assets/placeholders/product.svg" alt="手机壳" loading="lazy"><figcaption>手机壳</figcaption></figure>
+            <figure class="prod-source"><img src="assets/placeholders/media.svg" alt="原始画面" loading="lazy"><figcaption>原始素材</figcaption></figure>
+            <figure class="prod-item p3"><img src="assets/placeholders/product.svg" alt="帆布袋" loading="lazy"><figcaption>帆布袋</figcaption></figure>
+            <figure class="prod-item p4"><img src="assets/placeholders/product.svg" alt="行李箱" loading="lazy"><figcaption>行李箱</figcaption></figure>
+          </div>
+          <div class="prod-panel">
+            <div class="prod-steps" aria-hidden="true">
+              <span class="is-active" data-step data-title="素材采集" data-description="从品牌主视觉或一张原始照片开始，确认需要延展的核心元素。">采集</span>
+              <span data-step data-title="风格锁定" data-description="提炼色彩、构图与图形语言，锁定统一的视觉风格。">锁定</span>
+              <span data-step data-title="AI 生成" data-description="按不同产品的版型和尺寸，生成适配的图案与画面。">生成</span>
+              <span data-step data-title="细节检查" data-description="逐一校对印刷尺寸、色差与细节，确保可以直接生产。">检查</span>
+              <span data-step data-title="成品呈现" data-description="输出产品效果图与生产文件，完成从数字到实体的延展。">呈现</span>
+            </div>
+            <input class="prod-range" type="range" min="0" max="100" value="0" step="1" aria-label="移过或拖动进度条，查看制作流程与产品展开进度">
+            <div class="prod-detail" aria-live="polite"><span class="prod-count" data-prod-count>01 / 05</span><h3 data-prod-title>素材采集</h3><p data-prod-desc>从品牌主视觉或一张原始照片开始，确认需要延展的核心元素。</p></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 联系 -->
+    <section class="section contact-wrap" id="contact" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact" data-reveal>
+          <div class="contact-sky" aria-hidden="true"><span class="cloud c1"></span><span class="cloud c2"></span></div>
+          <div class="contact-copy">
+            <span class="kicker">CONTACT</span>
+            <h2 id="contact-title"><span>有一个想法？</span><em>一起把它造成梦。</em></h2>
+            <p>无论是一支广告、一场演出视觉，还是一个还没成形的念头，都欢迎来聊。我们会在一个工作日内回复。</p>
+          </div>
+          <div class="contact-card" role="group" aria-label="联系方式">
+            <div class="contact-row">
+              <span class="contact-label">邮箱</span>
+              <a class="contact-value" data-contact-email href="mailto:hello@example.com">hello@example.com</a>
+            </div>
+            <div class="contact-row">
+              <span class="contact-label">微信号</span>
+              <button class="contact-value contact-copy-btn" type="button" data-copy-wechat="your-wechat-id" aria-label="复制微信号 your-wechat-id" aria-describedby="wechat-copy-status"><span>your-wechat-id</span><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="8" y="8" width="12" height="13" rx="2"></rect><path d="M16 8V5a2 2 0 0 0-2-2H5a2 2 0 0 0-2 2v9a2 2 0 0 0 2 2h3"></path></svg></button>
+            </div>
+            <p class="contact-status" id="wechat-copy-status" role="status" aria-live="polite">点击微信号即可复制。</p>
+            <span class="contact-tags">商务合作　/　项目咨询</span>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <img class="footer-logo" src="assets/brand/logo.svg" alt="造梦佰乐" width="661" height="246">
+      <nav class="footer-links" aria-label="页脚导航"><a href="#works">作品</a><a href="#about">关于我们</a><a href="#contact">联系合作</a></nav>
+      <span class="footer-copy">© <span data-year></span> 造梦佰乐</span>
+    </div>
+  </footer>
+
+  <script src="assets/config.js"></script>
+  <script src="assets/translations.js"></script>
+  <script src="assets/language.js"></script>
+  <script src="assets/site.js"></script>
+  <script src="assets/contact.js"></script>
+</body>
+</html>
